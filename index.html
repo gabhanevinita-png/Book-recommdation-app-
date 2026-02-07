@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Book Recommendation Engine</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+</head>
+<body class="light">
+
+<div class="toggle">
+    <button onclick="toggleTheme()">🌙 Toggle Theme</button>
+</div>
+
+<div class="container">
+    <h1>📚 Book Recommendation Engine</h1>
+    <p class="subtitle">Smart recommendations. Beautiful UI.</p>
+
+    <input type="text" id="search" placeholder="🔍 Search books..." onkeyup="searchBooks()">
+
+    <div class="glass">
+        <select id="genre">
+            <option value="All">All</option>
+            <option value="Fantasy">Fantasy</option>
+            <option value="Self-Help">Self-Help</option>
+            <option value="Mystery">Mystery</option>
+            <option value="Dystopian">Dystopian</option>
+            <option value="Romance">Romance</option>
+            <option value="Science Fiction">Science Fiction</option>
+            <option value="Non-Fiction">Non-Fiction</option>
+            
+
+        </select>
+        <button onclick="recommend()">✨ Recommend</button>
+    </div>
+
+    <div class="grid" id="bookList"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
